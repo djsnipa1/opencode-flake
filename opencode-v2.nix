@@ -13,7 +13,7 @@
 }:
 
 let
-  version = "2.6.6";
+  version = "2.6.7";
 
   # Platform mapping: Nix system -> npm package name
   platformMap = {
@@ -31,10 +31,10 @@ let
   #   nix-prefetch-url --type sha256 https://registry.npmjs.org/@opencode/cli-${target}/-/cli-${target}-${version}.tgz
   #   nix hash to-sri --type sha256 <hash>
   hashes = {
-    "linux-arm64" = "sha256-xQFpVAn0FQvLJtSvSsooaSeFwJJ8w6k6KcDB7rC6K0Q=";
-    "linux-x64" = "sha256-lSOlWc6u3wR548QeSrnB411K2Xm2PZOJJm6aGwZGOKU=";
-    "darwin-x64" = "sha256-XESSwQsVIlGQ34n+7nTz+43NWFuQ5TGtRYbPBIsu8U4=";
-    "darwin-arm64" = "sha256-CKfHrxNu8ZpmuuceA1P6jdBxcNnCo2ktBQj3SmIECiQ=";
+    "linux-arm64" = "sha256-hE5kLF4ZT1jg+jDZde3yIroWVJ9EmlG3Jjd/A0ZA1cc=";
+    "linux-x64" = "sha256-/d4nCBPFGSfTsTRPkUZcJTuSFBxHZjm3IEi+ekRIoas=";
+    "darwin-x64" = "sha256-TgvuKvOFPKRUHsFUOY3rUXSEa96Z8UxTWf5zQw3b6zI=";
+    "darwin-arm64" = "sha256-vysTg4Vv3CSNqAtGYCaA22b9n23GXccrdPOXeStdrd0=";
   };
 
   src = fetchurl {
